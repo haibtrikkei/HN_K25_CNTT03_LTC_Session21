@@ -1,0 +1,44 @@
+1. Chức năng login/register
+	- Tạo cấu trúc Users gồm các thông tin:
+		+ username
+		+ password
+		+ fullName
+		+ address
+		+ phone
+		+ email
+		+ role
+		+ enable
+		
+	Các chức năng với user:
+	1. Register (do admin thực hiện, tạo sẵn 1 tài khoản
+		có quyền admin, register các tài khoản khác)
+	2. Cho phép enable hoặc disable tài khoản (do admin thực hiện)
+	3. Cập nhật thông tin tài khoản (do user thực hiện)
+	4. Thay đổi mật khẩu
+2. Nghiệp vụ:
+	Thường có quan hệ:
+		Danh mục sản phẩm -> Sản phẩm (1 danh mục có nhiều sản phẩm)
+			-> Đặt hàng -> Đơn hàng
+			
+		Lớp học -> Sinh viên -> Môn học -> Điểm thi
+		
+		Danh mục sách -> Sách -> Độc giả -> Mược sách -> Trả sách
+		
+
+Trong ứng dụng đi lần lượt:
+1. Login -> Vào hệ thống
+2. Menu tổng:
+		1. Quản lý danh mục
+		2. Quản lý sản phẩm
+		3. Quản lý người dùng
+		4. Quản lý đơn hàng
+		5. Kết thúc
+		
+	Ấn 1: Chọn Quản lý danh mục, ra menu con:
+		1. Danh sách danh mục
+		2. Thêm mới danh mục
+		3. Cập nhật danh mục
+		4. Xoá danh mục
+		5. Sắp xếp tăng/giảm theo tên danh mục
+		6. Tìm kiếm danh mục theo tên
+		7. Trở lại
